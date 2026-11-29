@@ -37,6 +37,9 @@ function renderConsent() {
   document.getElementById("consentTitle").textContent = localText("title");
   document.getElementById("consentSalutation").textContent = localText("salutation");
   document.getElementById("consentIntroduction").textContent = localText("introduction");
+  document.getElementById("instructionTitle").textContent = localText("instruction_title");
+  document.getElementById("instructionDescription").textContent = localText("instruction_description");
+  document.getElementById("instructionVideoLink").textContent = localText("instruction_video_link");
   document.getElementById("decisionQuestion").textContent = localText("decision_question");
   document.getElementById("agreeBtn").textContent = localText("agree_label");
   document.getElementById("declineBtn").textContent = localText("decline_label");
@@ -169,6 +172,7 @@ function onReview() {
 }
 
 function showDeclined() {
+  document.getElementById("instructionVideo").pause();
   document.getElementById("consentContent").hidden = true;
   document.getElementById("declinedPanel").hidden = false;
   document.getElementById("declinedHeading").focus();

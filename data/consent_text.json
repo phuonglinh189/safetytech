@@ -104,6 +104,18 @@
       }
     }
   ],
+  "instruction_title": {
+    "zh": "操作說明影片",
+    "en": "Instruction Video"
+  },
+  "instruction_description": {
+    "zh": "在決定是否參與調查之前，請先觀看此影片，了解如何使用評估工具。",
+    "en": "Please watch this video to learn how to use the assessment tool before deciding whether to participate."
+  },
+  "instruction_video_link": {
+    "zh": "在新分頁開啟操作說明影片",
+    "en": "Open the instruction video in a new tab"
+  },
   "decision_question": {
     "zh": "請問您同不同意參與調查?",
     "en": "Do you agree to participate in the survey?"
