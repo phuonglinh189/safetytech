@@ -11,6 +11,9 @@ const localText = (key) => {
 
 async function init() {
   LANG = WorkshopI18n.getLang();
+  const videoPath = LANG === "zh" ? "../video_MAN.mp4" : "../video_ENG.mp4";
+  document.getElementById("instructionVideo").src = videoPath;
+  document.getElementById("instructionVideoLink").href = videoPath;
   CONSENT = await WorkshopI18n.loadJson("../data/consent_text.json");
   document.documentElement.lang = LANG === "zh" ? "zh-Hant" : "en";
   document.title = localText("header_subtitle");
