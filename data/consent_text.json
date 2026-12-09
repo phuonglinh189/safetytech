@@ -13,8 +13,8 @@
     "en": "Dear Expert,"
   },
   "introduction": {
-    "zh": "首先，感謝您參與本次的工作坊。在成熟度模型操作開始之前，以下將先介紹研究內容。",
-    "en": "Thank you for taking part in this workshop. Before we begin the maturity model exercise, the following introduces the content of the research."
+    "zh": "首先，感謝您參與本次的問卷，以下將先介紹智慧安全工地成熟度模型研究內容。",
+    "en": "Thank you for taking part in this questionnaire. The following introduces the research on the Digital Safety Construction Site Maturity Model."
   },
   "sections": [
     {
@@ -29,7 +29,7 @@
       "id": "exercise-purpose",
       "heading": {"zh": "操作與調查目的", "en": "Purpose of the Exercise and Survey"},
       "paragraphs": {
-        "zh": ["本研究透過專家問卷調查，獲取關於「工地安全監控與檢查之數位技術導入成熟度評估工具」的建議，確保研究的完整性與科學性。本次工作坊亦欲驗證該成熟度評估工具的實用性。本成熟度模型的組成指標涵蓋執行策略、執行流程、人力與技術四大構面。在操作過程中，您將針對各項指標選擇貴組織目前的成熟度等級與目標成熟度等級。使用工具後，您可以1至5分為評估本評估工具的實用性。您的建議將有助於我們改善對成熟度模型的理解與運用。透過成熟度評估，組織將能辨識需優先強化的能力面向，進而提升安全技術導入的成效與順利程度。"],
+        "zh": ["本研究將透過本次專家問卷調查，取得關於「工地安全監控與檢查之數位技術導入成熟度評估工具」的建議，以確保此研究的完整性與科學性。本次問卷亦欲驗證該成熟度評估工具的實用性。本成熟度模型的組成指標涵蓋執行策略、執行流程、人力與技術四大構面。在填寫過程中，您將針對各項指標選擇貴組織目前的成熟度等級與目標成熟度等級。使用此線上工具後，您可以1至5分為評估本評估工具的實用性。您的建議將有助於我們改善對成熟度模型的理解與運用。透過成熟度評估，組織將能辨識需優先強化的能力面向，進而提升安全技術導入的成效與順利程度。"],
         "en": ["This research uses an expert questionnaire survey to gather recommendations on the digital technology adoption maturity assessment tool for construction safety monitoring and inspection, ensuring the completeness and scientific rigor of the study. The exercise also seeks to validate the practicability of maturity assessment tool. The components of the maturity model include indicators covered 4 domains execution strategy, execution process, workforce, and technology. In the exercise, you will select your organization current and target maturity level for each indicator. After using the tool, you are able to evaluate the usefulness of tool by selecting the score from 1-5. Your recommendations will help us improve the understanding and use of the maturity model. Through this maturity assessment, organizations will be able to identify the capability areas that most need strengthening, thereby improving the effectiveness and smoothness of safety technology adoption."]
       }
     },
@@ -37,7 +37,7 @@
       "id": "survey-content",
       "heading": {"zh": "操作與調查內容", "en": "Content of the Exercise and Survey"},
       "paragraphs": {
-        "zh": ["本調查包含三個主要部分："],
+        "zh": ["本調查包含兩個主要部分："],
         "en": ["This survey consists of two main parts:"]
       },
       "items": {
@@ -97,7 +97,7 @@
         ],
         "en": [
           "If you have any questions or concerns during or after the survey, or would like further information about the research, please contact:",
-          "Phuong Linh Le, PhD candidate, Department of Civil Engineering, National Taiwan University — [d12521021@ntu.edu.tw]",
+          "Phuong Linh Le, Ph.D. candidate, Department of Civil Engineering, National Taiwan University — [d12521021@ntu.edu.tw]",
           "Jacob J. Lin, Associate Professor, Department of Civil Engineering, National Taiwan University — [jacoblin@ntu.edu.tw]",
           "Thank you very much!"
         ]
